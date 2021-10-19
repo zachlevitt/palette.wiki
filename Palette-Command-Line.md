@@ -28,3 +28,9 @@ source ~/.bash_profile`
 
 ### export one band
 `gdal_translate -b 76 hrrr.t22z.wrfsfcf00.grib2 hrrr.t22z.wrfsfcf00.tif`
+
+### convert tiff to ASCII
+`gdal_translate  -of AAIGrid resampled_gebco_europe.tif resampled_gebco_europe.asc`
+
+### resample tif 
+`gdalwarp -tr 0.02 0.02 -r bilinear gebco_2021_n72.12088330932687_s30.155564873674905_w-19.956144380469624_e35.605179424536516.tif resampled_gebco_eAsia.tif`
