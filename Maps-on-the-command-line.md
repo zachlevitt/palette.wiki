@@ -32,4 +32,4 @@ source ~/.bash_profile`
 `gdal_translate  -of AAIGrid [INPUT_FILENAME].tif [OUTPUT_FILENAME].asc`
 
 ### resample tif 
-`gdalwarp -tr 0.02 0.02 -r bilinear gebco_2021_n72.12088330932687_s30.155564873674905_w-19.956144380469624_e35.605179424536516.tif resampled_gebco_eAsia.tif`
+`gdalwarp -tr 0.02 0.02 -r bilinear [INPUT_FILENAME].tif [OUTPUT_FILENAME].tif`
