@@ -7,8 +7,8 @@ source: Dylan Moriarty's [cookbook](https://github.com/DylanMoriarty/cookbook/wi
 # GDAL
 
 ### get GDAL set up: 
-`echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile
-source ~/.bash_profile`
+`echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH'`
+`~/.bash_profile source ~/.bash_profile`
 
 ### get certain bands
 `gdal_calc.py -A 2001_NLCD_Developed_Classes_Mercator.tif --outfile=2001_NLCD_Developed_Classes_Only_Mercator.tif --calc="A*logical_and(A>20,A<25)"`
