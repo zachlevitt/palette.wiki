@@ -37,3 +37,6 @@ source ~/.bash_profile`
 
 ### resample tif 
 `gdalwarp -tr 0.02 0.02 -r bilinear [INPUT_FILENAME].tif [OUTPUT_FILENAME].tif`
+
+### Merge rasters 
+gdalwarp DEM_USA/USA-A1-ShadedRelief-90M-6landforms-40details-PROJECTED4326.tif DEM_USA/USA-B1-ShadedRelief-90M-6landforms-40details-PROJECTED4326.tif DEM_USA/USA-MERGED-ShadedRelief-90M-6landforms-40details.tif
