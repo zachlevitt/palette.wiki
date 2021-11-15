@@ -1,4 +1,4 @@
-#Pyramid Shader
+# Pyramid Shader
 
 `Java -jar PyramidShader.jar`
 
