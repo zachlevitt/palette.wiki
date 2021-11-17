@@ -11,7 +11,7 @@ source: Dylan Moriarty's [cookbook](https://github.com/DylanMoriarty/cookbook/wi
 # GDAL
 
 ### get GDAL set up: 
-`echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile`
+`echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile`<br>
 `source ~/.bash_profile`
 
 ### get certain bands
