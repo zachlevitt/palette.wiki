@@ -43,3 +43,9 @@ source: Dylan Moriarty's [cookbook](https://github.com/DylanMoriarty/cookbook/wi
 
 ### Crop raster to shapefile
 `gdalwarp -cutline DEM_USA/north_america_USAALBERS.shp GEBCO_18_Nov_2021_cc97cbd5e04b/animation_dem_gebco_landforms6_detail0-reprojected.tif GEBCO_18_Nov_2021_cc97cbd5e04b/animation_dem_gebco_landforms6_detail0_cropped.tif`      
+
+
+## ffmpeg
+
+### Add white space to video
+ `ffmpeg -i outputVideos/output_smoke_0327_0328.mp4 -filter_complex "[0]pad=h=374+ih:x=187:y=187:color=white" outputAdd.mp4`
