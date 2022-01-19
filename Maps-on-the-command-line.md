@@ -10,6 +10,9 @@ source: Dylan Moriarty's [cookbook](https://github.com/DylanMoriarty/cookbook/wi
 
 # GDAL
 
+### reproject raster (from Scott Reinhard)
+gdalwarp -t_srs `PROJSTRING` -overwrite INPUT.tif OUTPUT.tif
+
 ### get GDAL set up: 
 `echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile`<br>
 `source ~/.bash_profile`
