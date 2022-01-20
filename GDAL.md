@@ -1,6 +1,3 @@
-
-# GDAL
-
 ### reproject raster 
     gdalwarp -t_srs 'PROJ STRING' -overwrite INPUT.tif OUTPUT.tif
 
