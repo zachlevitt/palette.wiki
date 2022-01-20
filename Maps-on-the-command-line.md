@@ -11,10 +11,10 @@ source: Dylan Moriarty's [cookbook](https://github.com/DylanMoriarty/cookbook/wi
 # GDAL
 
 ### reproject raster 
-gdalwarp -t_srs `PROJSTRING` -overwrite INPUT.tif OUTPUT.tif
+`gdalwarp -t_srs 'PROJ STRING' -overwrite INPUT.tif OUTPUT.tif`
 
 ### rescale raster to 16 bit unsigned integers
-gdal_translate -of GTiff -ot Byte -scale 1493 3336 0 65535 nm-projected.tif nm-projected-rescaled.tif
+`gdal_translate -of GTiff -ot Byte -scale 1493 3336 0 65535 nm-projected.tif nm-projected-rescaled.tif`
 
 ### get GDAL set up: 
 `echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile`<br>
