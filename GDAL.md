@@ -1,5 +1,5 @@
 ### prepare raster for blender
-    gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite afghanistan-dem.tif afghanistan-projected.tif && gdal_translate -of GTiff -ot Byte -scale -65 7540 0 65535 afghanistan-projected.tif afghanistan-projected-rescaled.tif
+    gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite afghanistan-dem.tif afghanistan-projected.tif && gdal_translate -of GTiff -ot Byte -scale -31 7833 0 65535 afghanistan-projected.tif afghanistan-projected-rescaled.tif
 
 ### reproject raster 
     gdalwarp -t_srs 'PROJ STRING' -overwrite INPUT.tif OUTPUT.tif
