@@ -4,4 +4,4 @@ Welcome to the palette wiki!
 
 ## [Mapshaper commands](https://github.com/zachlevitt/palette/wiki/Mapshaper)
 
-## [GDAL commands](https://github.com/zachlevitt/palette/wiki/GDAL)
+## [GDAL commands](https://github.com/zachlevitt/palette/wiki/GDAL-Reference)
