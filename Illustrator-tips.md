@@ -1,0 +1,1 @@
+To align svg exports from QGIS, copy same extent and then PASTE IN PLACE on artboard.
