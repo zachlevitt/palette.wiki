@@ -16,6 +16,10 @@
     echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile<br>
     source ~/.bash_profile
 
+### HILLSHADE
+    gdaldem hillshade /Users/zachlevitt/Documents/opinion/afghanistan/afg-dem-all-resampled_blur10.tif 
+/private/var/folders/1v/_ls_rj6d28b2y0k_mrxy58vh0000gp/T/processing_gORhNr/d2958fa45df24166864baaed7958f19d/OUTPUT.tif -of GTiff -b 1 -z 1.0 -s 1.0 -az 315.0 -alt 45.0
+
 ### get certain bands
     gdal_calc.py -A 2001_NLCD_Developed_Classes_Mercator.tif --outfile=2001_NLCD_Developed_Classes_Only_Mercator.tif --calc="A*logical_and(A>20,A<25)"
 
