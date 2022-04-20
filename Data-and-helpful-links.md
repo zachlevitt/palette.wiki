@@ -1,6 +1,4 @@
-## Helpful links
-
-### Climate variables (temp, precip)
+### Climate and weather (temp, precip)
   - [Climate Engine](https://app.climateengine.com/climateEngine)
     - Easy access to GEE datasets, weather data, etc
 
