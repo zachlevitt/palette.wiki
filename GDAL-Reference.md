@@ -3,6 +3,9 @@
 ### prepare raster for blender
     gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite afghanistan-dem.tif afghanistan-projected.tif && gdal_translate -of GTiff -ot UInt16 -scale -31 7833 0 65535 afghanistan-projected.tif afghanistan-projected-rescaled.tif
 
+### get min and max of tiff
+    gdalinfo -mm india_dem_zoom8_wider-projected.tif
+
 ### polygonize
     gdal_polygonize.py /Users/zachlevitt/Documents/gis/DEM_HILLSHADE_CONUS/elevation_90m_usa_smoothed10_hs.tif /Users/zachlevitt/Documents/gis/DEM_HILLSHADE_CONUS/elevation_90m_usa_smoothed10_hs_vector.shp -b 1 -f "ESRI Shapefile" elevation_90m_usa_smoothed10_hs_vector value
 
