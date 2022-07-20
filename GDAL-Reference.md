@@ -15,6 +15,11 @@
 ### reproject raster 
     gdalwarp -t_srs 'PROJ STRING' -overwrite INPUT.tif OUTPUT.tif
 
+### antimeridian netcdf fix
+    gdalwarp -t_srs EPSG:4326 -r bilinear -of GTIFF netcdf:INPUT.nc OUTPUT.tif
+    gdal_translate -a_srs EPSG:4326 -a_ullr -0.1250000 90.1250000 359.875 -90.125 -of VRT OUTPUT.tif ANOM_OUTPUT.vrt
+    gdalwarp -t_srs WGS84 ANOM_OUTPUT.vrt OUTPUT_ALIGNED.tif -wo SOURCE_EXTRA=1000 -te -180.125 -90.125 180.875 90.125
+
 ### rescale raster to 16 bit unsigned integers
     gdal_translate -of GTiff -ot Byte -scale 1493 3336 0 65535 nm-projected.tif nm-projected-rescaled.tif
 
