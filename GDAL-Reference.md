@@ -61,6 +61,10 @@
 ### Crop raster to shapefile
     gdalwarp -cutline DEM_USA/north_america_USAALBERS.shp GEBCO_18_Nov_2021_cc97cbd5e04b/animation_dem_gebco_landforms6_detail0-reprojected.tif GEBCO_18_Nov_2021_cc97cbd5e04b/animation_dem_gebco_landforms6_detail0_cropped.tif      
 
+### remove null values in raster
+    use r.null in GRASS in qgis
+
+
 ### untested from Tim Wallace: get OSM data for raster boundary
 ### Make bounding box geojson for clipping 
    tif_name="${1%.tif}"
