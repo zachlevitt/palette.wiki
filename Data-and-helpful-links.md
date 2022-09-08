@@ -1,6 +1,8 @@
 ### Climate and weather (temp, precip)
   - [Climate Engine](https://app.climateengine.com/climateEngine)
     - Easy access to GEE datasets, weather data, etc
+  - [CHIRPS rainfall](https://data.chc.ucsb.edu/products/CHIRPS-2.0/)
+    - Daily global historical rainfall at good res for country level maps in NETCDF format
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
