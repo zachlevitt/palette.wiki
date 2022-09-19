@@ -1,1 +1,1 @@
-Here's where to get it: http://terraincartography.com/PyramidShader/
+1. Download (Pyramid Shader)[http://terraincartography.com/PyramidShader/]
