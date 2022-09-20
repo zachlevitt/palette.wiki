@@ -1,5 +1,6 @@
 # Hillshades with Pyramid Shader
-<img width="1273" alt="Screen Shot 2022-09-18 at 9 51 47 PM" src="https://user-images.githubusercontent.com/39925238/190938533-cdc9c430-f0e8-4ba7-8b5d-7f2e5dbd5d6b.png">
+<img width="756" alt="Screen Shot 2022-09-20 at 12 12 33 AM" src="https://user-images.githubusercontent.com/39925238/191165885-082a0f8c-d58e-42e2-b945-fbe13b972770.png">
+
 
 ## What is Pyramid Shader?
 
