@@ -40,15 +40,15 @@ Pyramid Shader only accepts ESRI ASCII files, which you can convert to in QGIS o
 Now that we have our ASCII file, here's what we can do:
     
 ## What you can do
-#### 1. Scale
+#### 1. Scaling
 1. Edit -> Scale Grid Values
-2. Vertical Exaggeration for Shading
+2. Visualization tab -> Vertical Exaggeration for Shading (0 - 5)
 
 #### 2. Generalize
-1. Landforms removal - level of blurring
-2. Details removal - amount of detail gone
+1. Generalization -> Landforms Removal (1 - 10, blur level of generalization)
+2. Generalization -> Details Removal (0 - 100, degree of generalization)
 
 #### Visualize
-1. Exposition Color
-2. Bivariate Color
-
+1. Visualization -> Gray Shading (simple basemap)
+2. Visualization -> Exposition Color (customization based on lighting)
+3. Visualization -> Hypsometric Color (customization based on elevation)
