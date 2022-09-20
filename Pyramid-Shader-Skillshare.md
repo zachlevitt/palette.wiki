@@ -12,9 +12,11 @@ To run Pyramid Shader locally, you must first install [Java 8](https://www.java.
 
 ### How to use
 To open the Java application, run the following line from your terminal:
+
     Java -jar PyramidShader.jar
 
 Data format: Pyramid Shader accepts ESRI ASCII files, which you can convert to in QGIS or using this GDAL command: 
+
     gdal_translate  -of AAIGrid INPUT_FILENAME.tif OUTPUT_FILENAME.asc
 
 
