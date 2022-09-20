@@ -23,18 +23,18 @@ To open the Java application, run the following line from your terminal:
 Before bringing your data into Pyramid Shader, you may want to reproject your data to a better projection for your use case.
  
     # reproject
-    gdalwarp -s_srs 'EPSG:4326' -t_srs '+proj=aea +lat_0=37.5 +lon_0=-96 +lat_1=29.5 +lat_2=45.5 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs' -overwrite elevation_90m_usa.tif elevation_90m_usa_proj.tif
+    gdalwarp -s_srs 'EPSG:4326' -t_srs '+proj=aea +lat_0=37.5 +lon_0=-96 +lat_1=29.5 +lat_2=45.5 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs' -overwrite srtm_1km_conus.tif srtm_1km_conus_proj.tif
 
 Hillshades often have too much detail, so here we downsample the DEM to half the pixel size:
 
     # resample to a fewer pixels
-    gdalwarp -tr 180 180 -r cubicspline elevation_90m_usa_proj.tif elevation_180m_usa_proj.tif
+    gdalwarp -tr 180 180 -r cubicspline srtm_1km_conus_proj.tif srtm_2km_conus_proj.tif
 
 Pyramid Shader only accepts ESRI ASCII files, which you can convert to in QGIS or using this GDAL command:
     
     #convert to ASCII format
     gdal_translate  -of AAIGrid INPUT_FILENAME.tif OUTPUT_FILENAME.asc
-    gdal_translate  -of AAIGrid elevation_180m_usa_proj.tif elevation_180m_usa_proj.asc
+    gdal_translate  -of AAIGrid srtm_2km_conus_proj.tif srtm_2km_conus_proj.asc
 
 Now that we have our ASCII file, here's what we can do:
     
