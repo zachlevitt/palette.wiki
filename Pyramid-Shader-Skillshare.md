@@ -2,18 +2,6 @@
 <img width="756" alt="Screen Shot 2022-09-20 at 12 12 33 AM" src="https://user-images.githubusercontent.com/39925238/191165885-082a0f8c-d58e-42e2-b945-fbe13b972770.png">
 
 
-## What is Pyramid Shader?
-
-Pyramid Shader is a free application for visualizing elevation data developed by [Bernhard Jenny](http://berniejenny.info/), [Charles Preppernau](https://geolographer.xyz/) and [Jim Eynard](https://www.linkedin.com/in/jimeynard). 
-
-
-## Download and install 
-
-To install, first visit the website for [Pyramid Shader](http://terraincartography.com/PyramidShader/) and download the [Java JAR file](http://terraincartography.com/PyramidShader/PyramidShader1.1.1/PyramidShader.jar.zip). There is also an option for Windows exe file.
-
-To run Pyramid Shader locally, you must first install [Java 8](https://www.java.com/en/download/).
-
-
 ## How to use
 To open the Java application, run the following line from your terminal:
 
