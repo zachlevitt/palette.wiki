@@ -4,6 +4,8 @@
   - [CHIRPS rainfall](https://data.chc.ucsb.edu/products/CHIRPS-2.0/)
     - Daily global historical rainfall at good res for country level maps in NETCDF format
     - https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
+  - NOAA products: https://www.nco.ncep.noaa.gov/pmb/products/
+    - RTMA: https://www.nco.ncep.noaa.gov/pmb/products/rtma/
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
