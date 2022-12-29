@@ -6,6 +6,7 @@
     - https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
   - NOAA products: https://www.nco.ncep.noaa.gov/pmb/products/
     - RTMA: https://www.nco.ncep.noaa.gov/pmb/products/rtma/
+    - Precip historical over the past month/year: https://water.weather.gov/precip/
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
