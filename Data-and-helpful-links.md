@@ -3,6 +3,7 @@
     - Easy access to GEE datasets, weather data, etc
   - [CHIRPS rainfall](https://data.chc.ucsb.edu/products/CHIRPS-2.0/)
     - Daily global historical rainfall at good res for country level maps in NETCDF format
+  - [U.S. Climate Normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
    
   - NOAA products: https://www.nco.ncep.noaa.gov/pmb/products/
     - RTMA: https://www.nco.ncep.noaa.gov/pmb/products/rtma/
