@@ -3,10 +3,14 @@
     - Easy access to GEE datasets, weather data, etc
   - [CHIRPS rainfall](https://data.chc.ucsb.edu/products/CHIRPS-2.0/)
     - Daily global historical rainfall at good res for country level maps in NETCDF format
-    - https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
+   
   - NOAA products: https://www.nco.ncep.noaa.gov/pmb/products/
     - RTMA: https://www.nco.ncep.noaa.gov/pmb/products/rtma/
+    - HRRR: https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
+  - Precipitation
     - Precip historical over the past month/year: https://water.weather.gov/precip/
+    - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
+    - Data links: https://www.emc.ncep.noaa.gov/mmb/SREF/pcpanl/
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
