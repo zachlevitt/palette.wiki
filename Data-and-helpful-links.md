@@ -6,8 +6,8 @@
   - [U.S. Climate Normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
    
   - NOAA products: https://www.nco.ncep.noaa.gov/pmb/products/
-    - RTMA: https://www.nco.ncep.noaa.gov/pmb/products/rtma/
-    - HRRR: https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
+    - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/)
+    - [HRRR](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
   - Precipitation
     - Precip historical over the past month/year: https://water.weather.gov/precip/
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
