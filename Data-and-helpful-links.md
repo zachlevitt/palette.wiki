@@ -11,6 +11,7 @@
     - Precip historical over the past month/year: https://water.weather.gov/precip/
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
     - Data links: https://www.emc.ncep.noaa.gov/mmb/SREF/pcpanl/
+    - Observed rainfall: https://water.weather.gov/precip/download.php
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
