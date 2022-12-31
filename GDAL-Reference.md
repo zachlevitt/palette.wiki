@@ -1,6 +1,3 @@
-### prepare raster for blender
-    gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite afghanistan-dem.tif afghanistan-projected.tif && gdal_translate -of GTiff -ot UInt16 -scale -31 7833 0 65535 afghanistan-projected.tif afghanistan-projected-rescaled.tif
-
 ### get min and max of tiff
     gdalinfo -mm india_dem_zoom8_wider-projected.tif
 
@@ -9,6 +6,8 @@
 
 ### convert PNG to TIF with coords
     gdal_translate -of GTiff -a_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -a_ullr  (UPPER LEFT) -1160186.438 746557.603  (UPPER RIGHT ORDER FLIPPED) 927280.328 -753678.566 afghanistan-hillshade-render-dark-ps-hazy.png afgh-hillshade-hazyrender.tif
+
+
 
 ### reproject raster 
     gdalwarp -t_srs 'PROJ STRING' -overwrite INPUT.tif OUTPUT.tif
@@ -20,6 +19,9 @@
 
 ### rescale raster to 16 bit unsigned integers
     gdal_translate -of GTiff -ot Byte -scale 1493 3336 0 65535 nm-projected.tif nm-projected-rescaled.tif
+
+### prepare raster for blender
+    gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite afghanistan-dem.tif afghanistan-projected.tif && gdal_translate -of GTiff -ot UInt16 -scale -31 7833 0 65535 afghanistan-projected.tif afghanistan-projected-rescaled.tif
 
 ### get GDAL set up: 
     echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile<br>
