@@ -7,5 +7,3 @@ Welcome to the palette wiki!
 ## [Mapshaper commands](https://github.com/zachlevitt/palette/wiki/Mapshaper)
 
 ## [GDAL commands](https://github.com/zachlevitt/palette/wiki/GDAL-Reference)
-
-## [Hillshade maps workflow](https://github.com/zachlevitt/palette/wiki/Hillshade-with-projectionwizard,-GDAL,-QGIS-and-Blender) (in progress)
