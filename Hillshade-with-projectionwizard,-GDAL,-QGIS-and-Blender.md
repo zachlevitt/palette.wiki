@@ -1,5 +1,5 @@
 1. Go to [Projection Wizard](https://projectionwizard.org/#) and define bounding box for map. Copy proj code and coordinates.
-2. Open Martini. Enter coordinates from Projection Wizard. Export to geotiff.
+2. Get DEM data
 3. Gdalinfo to get max and min of dem.
 
     gdalinfo -mm input.tif
