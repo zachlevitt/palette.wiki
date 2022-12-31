@@ -1,3 +1,5 @@
+******IN PROGRESS********
+
 1. Go to [Projection Wizard](https://projectionwizard.org/#) and define bounding box for map. Copy proj code and coordinates.
 2. Get DEM data
 3. Gdalinfo to get max and min of dem.
