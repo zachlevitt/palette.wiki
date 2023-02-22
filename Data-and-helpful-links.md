@@ -6,12 +6,15 @@
   - [U.S. Climate Normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
   - [NOAA products](https://www.nco.ncep.noaa.gov/pmb/products/)
     - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/)
-    - [HRRR](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
+    - [HRRR documentation](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
+    - [HRRR data Google Cloud]([Google Cloud, Archived NOAA HRRR Smoke data](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1))
   - Precipitation
     - Precip historical over the past month/year: https://water.weather.gov/precip/
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
     - Data links: https://www.emc.ncep.noaa.gov/mmb/SREF/pcpanl/
     - Observed rainfall: https://water.weather.gov/precip/download.php
+  - Snow
+    - Source at NOAA: Shawn Carter shawn.carter@noaa.gov, good source for snow depth 3 days out, but he has to send files individually on FTP server
 
 ### Fires
   - [NASA FIRMS: Archive download for points](https://firms.modaps.eosdis.nasa.gov/download/)<br>
