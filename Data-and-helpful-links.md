@@ -5,7 +5,7 @@
     - Daily global historical rainfall at good res for country level maps in NETCDF format
   - [U.S. Climate Normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
   - [NOAA products](https://www.nco.ncep.noaa.gov/pmb/products/)
-    - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/)
+    - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/) - real-time analysis of wind, temperature
     - [HRRR documentation](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
     - [HRRR data Google Cloud](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1)
   - Precipitation
