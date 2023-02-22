@@ -7,7 +7,7 @@
   - [NOAA products](https://www.nco.ncep.noaa.gov/pmb/products/)
     - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/)
     - [HRRR documentation](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
-    - [HRRR data Google Cloud]([Google Cloud, Archived NOAA HRRR Smoke data](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1))
+    - [HRRR data Google Cloud](Google Cloud, Archived NOAA HRRR Smoke data](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1)
   - Precipitation
     - [Historical precip over the past month/year, NWS](https://water.weather.gov/precip/)
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
