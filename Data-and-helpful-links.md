@@ -54,6 +54,7 @@
 
 ## Native lands data
   - https://nativeland.info/
+  - [Land survey system polygons, BLM](https://catalog.data.gov/dataset/blm-national-public-land-survey-system-polygons-national-geospatial-data-asset-ngda)
 
 ## Abortion facility data
   - Caitlin Myers' abortion facility [database](https://osf.io/tj4ud/)
