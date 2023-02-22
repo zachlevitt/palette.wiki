@@ -4,6 +4,8 @@
   - [CHIRPS rainfall](https://data.chc.ucsb.edu/products/CHIRPS-2.0/)
     - Daily global historical rainfall at good res for country level maps in NETCDF format
   - [U.S. Climate Normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
+  - Global Forecast System [GFS](https://www.nco.ncep.noaa.gov/pmb/products/gfs/)
+  - [Climate Reanalyzer](https://climatereanalyzer.org/wx/todays-weather/?var_id=t2anom&ortho=4&wt=1)
   - [NOAA products](https://www.nco.ncep.noaa.gov/pmb/products/)
     - [RTMA](https://www.nco.ncep.noaa.gov/pmb/products/rtma/) - real-time analysis of wind, temperature
     - [HRRR documentation](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
