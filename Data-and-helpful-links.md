@@ -9,10 +9,10 @@
     - [HRRR documentation](https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml)
     - [HRRR data Google Cloud]([Google Cloud, Archived NOAA HRRR Smoke data](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1))
   - Precipitation
-    - Precip historical over the past month/year: https://water.weather.gov/precip/
+    - [Historical precip over the past month/year, NWS](https://water.weather.gov/precip/)
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
     - Data links: https://www.emc.ncep.noaa.gov/mmb/SREF/pcpanl/
-    - Observed rainfall: https://water.weather.gov/precip/download.php
+    - [Observed rainfall](https://water.weather.gov/precip/download.php)
   - Snow
     - Source at NOAA: Shawn Carter shawn.carter@noaa.gov, good source for snow depth 3 days out, but he has to send files individually on FTP server
 
@@ -31,14 +31,13 @@
     -   [Source](http://is4fires.fmi.fi/)
   - [Data for today and yesterday](https://nomads.ncep.noaa.gov/pub/data/nccf/com/hrrr/prod/)
     - For example, /hrrr.t22z.wrfsfcf00.grib2 is for 6 p.m ET (22 UTC). For near surface smoke you are looking for the variable called MASSDEN or mass density (band 76)
-  - Inventory of HRRR product: https://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfsfcf00.grib2.shtml
 
 ### Satellite imagery
   - [MODIS regional-level 250m imagery](https://worldview.earthdata.nasa.gov/)
   - [LANDSAT 90m](https://landsat.usgs.gov/)
     - Or: [Sentinel Hub](https://apps.sentinel-hub.com/eo-browser/?zoom=10&lat=41.9&lng=12.5&themeId=DEFAULT-THEME#lat=41.90074384269173&lng=12.499008178710938&zoom=10)
   - [Sentinel 30m](https://apps.sentinel-hub.com/eo-browser/)
-  - NICAR20 from Tim Wallace: https://github.com/timwallace/nicar20-imagery-sources
+  - [NICAR20 imagery sources from Tim Wallace](https://github.com/timwallace/nicar20-imagery-sources)
 
 
 ### Land cover
@@ -46,25 +45,22 @@
   - USGS NLCD
 
 ### DEM
-  - 30M: http://dwtkns.com/srtm30m/
-  - 90M: http://dwtkns.com/srtm/
-  - GEBCO
-  - ETOPO_global_1km_relief_and_bathymetry: https://portal.opentopography.org/raster?opentopoID=OTSRTM.042013.4326.1
-  - https://www.bodc.ac.uk/data/hosted_data_systems/gebco_gridded_bathymetry_data/
+  - [SRTM 30M](http://dwtkns.com/srtm30m/) - also available on GEE
+  - [SRTM 90M](http://dwtkns.com/srtm/) - also available on GEE
+  - [GEBCO worldwide bathymetry data](https://www.gebco.net/data_and_products/gridded_bathymetry_data/)
+  - [open topography global_1km_relief_and_bathymetry](https://portal.opentopography.org/raster?opentopoID=OTSRTM.042013.4326.1)
 
 ## Native lands data
-  - https://nativeland.info/
+  -[Native Land Information System](https://nativeland.info/)
   - [Land survey system polygons, BLM](https://catalog.data.gov/dataset/blm-national-public-land-survey-system-polygons-national-geospatial-data-asset-ngda)
 
-## Abortion facility data
-  - Caitlin Myers' abortion facility [database](https://osf.io/tj4ud/)
-  - ANSIRH [database]()
-
-## Crisis pregnancy center data
+## Abortion facility and CPC data
+  - [Caitlin Myers' abortion facility database](https://osf.io/tj4ud/)
+  - ANSIRH database
   - Reproaction database, geocoded, no mobile clinics
 
 ## urbanization
   - https://osf.io/fzv5e/
 
-### Projections
-  - ProjectionWizard: https://projectionwizard.org/
+### Projection tools
+  - [ProjectionWizard](https://projectionwizard.org/)
