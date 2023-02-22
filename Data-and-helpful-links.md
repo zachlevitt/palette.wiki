@@ -15,7 +15,7 @@
     - Data access up to month previous: https://data.eol.ucar.edu/cgi-bin/codiac/fgr_form/id=21.093
     - Data links: https://www.emc.ncep.noaa.gov/mmb/SREF/pcpanl/
     - [Observed rainfall](https://water.weather.gov/precip/download.php)
-    = [Global drought monitor, SPEI](https://spei.csic.es/map/maps.html#months=1#month=0#year=2022)
+    - [Global drought monitor, SPEI](https://spei.csic.es/map/maps.html#months=1#month=0#year=2022)
   - Snow
     - Source at NOAA: Shawn Carter shawn.carter@noaa.gov, good source for snow depth 3 days out, but he has to send files individually on FTP server
 
