@@ -18,6 +18,8 @@
     - [Global drought monitor, SPEI](https://spei.csic.es/map/maps.html#months=1#month=0#year=2022)
   - Snow
     - Source at NOAA: Shawn Carter shawn.carter@noaa.gov, good source for snow depth 3 days out, but he has to send files individually on FTP server
+    - [Forecast snow depth](https://www.nohrsc.noaa.gov/interactive/html/map.html?ql=station&zoom=&loc=33.19+N%2C+119.86+W&var=ssm_depth&dy=2023&dm=2&dd=25&dh=21&snap=1&o9=1&o12=1&o13=1&lbl=m&mode=pan&extents=us&min_x=-128.725&min_y=31.88333333333&max_x=-109.79166666667&max_y=42.533333333329&coord_x=+-119.86&coord_y=+++33.19&zbox_n=35.06649999999637&zbox_s=33.19683333332988&zbox_e=-116.52483333333548&zbox_w=-119.86183333333489&metric=0&bgvar=dem&shdvar=shading&width=800&height=450&nw=800&nh=450&h_o=0&font=0&js=1&uc=0)
+    - [Observed](https://www.nohrsc.noaa.gov/snowfall_v2/)
 
 
 ### Fires
