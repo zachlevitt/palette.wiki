@@ -58,4 +58,11 @@
 ### remove null values in raster
     use r.null in GRASS in qgis
 
+### project alaska and hawaii dems for albersusa
+    AK is x0.37
+    +proj=aea +lat_1=55 +lat_2=70 +lat_0=65 +lon_0=-148 +x_0=0 +y_0=0
+
+    HI is x1 (no scaling)
+    +proj=aea +lat_1=19 +lat_2=24 +lat_0=20.9 +lon_0=-156.5 +x_0=0 +y_0=0
+
 [GDAL cheat sheet from Derek Watkins](https://github.com/dwtkns/gdal-cheat-sheet)
