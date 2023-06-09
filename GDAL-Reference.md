@@ -37,7 +37,7 @@
 ### output as mbtiles and create tiles
     gdal_translate INPUT.tif OUTPUT.mbtiles -of MBTILES && gdaladdo -r nearest OUTPUT.mbtiles 2 4 8 16
 
-### cropping
+### crop to extent
     gdalwarp -t_srs "EPSG:3857" -te_srs "EPSG:4326" -te -99.810246 29.378322 -94.712825 33.748783 -co COMPRESS=LZW -overwrite data.tif  data_crop.tif
 
 ### export one band
@@ -50,13 +50,16 @@
     gdalwarp -tr 0.02 0.02 -r bilinear [INPUT_FILENAME].tif [OUTPUT_FILENAME].tif
 
 ### Merge rasters 
-    gdalwarp dem1.tif dem2.tif dem_all.tif
+    gdal_merge.py -o dem_all.tif dem1.tif dem2.tif
 
-### Crop raster to shapefile
-    gdalwarp -cutline usa.shp dem.tif dem_cropped.tif      
+### crop raster to shapefile
+    gdalwarp -cutline usa.shp -crop_to_cutline dem.tif dem_cropped.tif      
 
 ### remove null values in raster
     use r.null in GRASS in qgis
+
+### remove geographic info from raster
+    gdal_edit.py -a_srs None data.tif
 
 ### project alaska and hawaii dems for albersusa
     AK is x0.37
