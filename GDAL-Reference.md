@@ -2,6 +2,10 @@
     echo 'export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH' >> ~/.bash_profile<br>
     source ~/.bash_profile
 
+### fix GDAL error: Fatal Python error: config_get_locale_encoding: failed to get the locale encoding: nl_langinfo(CODESET) failed
+Python runtime state: preinitialized
+    export LANG='' in Terminal
+
 ### reproject raster 
     gdalwarp -t_srs '+proj=aea +lat_0=33.790633 +lon_0=67.6757813 +lat_1=28.9919149 +lat_2=38.5893511 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' -overwrite INPUT.tif OUTPUT.tif
 
