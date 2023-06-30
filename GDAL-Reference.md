@@ -3,7 +3,6 @@
     source ~/.bash_profile
 
 ### fix GDAL error: Fatal Python error: config_get_locale_encoding: failed to get the locale encoding: nl_langinfo(CODESET) failed
-Python runtime state: preinitialized
     export LANG='' in Terminal
 
 ### reproject raster 
