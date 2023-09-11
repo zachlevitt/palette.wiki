@@ -78,3 +78,6 @@
 
 ### Projection tools
   - [ProjectionWizard](https://projectionwizard.org/)
+
+### Gdal hillshades
+  - [Rob Simmon](https://medium.com/@robsimmon/a-gentle-introduction-to-gdal-part-5-shaded-relief-ec29601db654)
