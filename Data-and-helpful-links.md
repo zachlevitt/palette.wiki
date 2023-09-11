@@ -34,6 +34,8 @@
   - [NOAA Significant Earthquakes](https://data.noaa.gov/metaview/page?xml=NOAA/NESDIS/NGDC/MGG/Hazards/iso/xml/G012153.xml&view=getDataView)
   - [USGS Significant earthquakes](https://earthquake.usgs.gov/earthquakes/browse/significant.php) 
   - [USGS Catalog](https://earthquake.usgs.gov/earthquakes/search/#%7B%22currentfeatureid%22%3A%22us7000krjx%22%2C%22mapposition%22%3A%5B%5B-38.27269%2C91.8457%5D%2C%5B26.58853%2C141.24023%5D%5D%2C%22autoUpdate%22%3A%5B%22autoUpdate%22%5D%2C%22feed%22%3A%22undefined_undefined%22%2C%22listFormat%22%3A%22default%22%2C%22restrictListToMap%22%3A%5B%5D%2C%22sort%22%3A%22largest%22%2C%22basemap%22%3A%22grayscale%22%2C%22overlays%22%3A%5B%22plates%22%5D%2C%22distanceUnit%22%3A%22km%22%2C%22timezone%22%3A%22local%22%2C%22viewModes%22%3A%5B%22list%22%2C%22settings%22%2C%22map%22%5D%2C%22event%22%3Anull%2C%22search%22%3Anull%7D)
+  - [North Africa faults](https://github.com/GEMScienceTools/n_africa_active_faults)
+
 ### Smoke
   - [Google Cloud, Archived NOAA HRRR Smoke data](https://console.cloud.google.com/marketplace/product/noaa-public/hrrr?project=python-232920&pli=1)
   - [S3 bucket, archive](https://noaa-hrrr-bdp-pds.s3.amazonaws.com/index.html)
