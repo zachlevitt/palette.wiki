@@ -47,7 +47,7 @@
     gdal_translate -b 76 data.grib2 data_b1.tif
 
 ### convert tiff to ASCII
-    gdal_translate  -of AAIGrid [INPUT_FILENAME].tif [OUTPUT_FILENAME].asc
+    gdal_translate  -of AAIGrid -co "FORCE_CELLSIZE=TRUE" [INPUT_FILENAME].tif [OUTPUT_FILENAME].asc
 
 ### resample tif 
     gdalwarp -tr 0.02 0.02 -r bilinear [INPUT_FILENAME].tif [OUTPUT_FILENAME].tif
