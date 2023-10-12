@@ -63,10 +63,11 @@
   - [SRTM 90M](http://dwtkns.com/srtm/) - also available on GEE
   - [GEBCO worldwide bathymetry data](https://www.gebco.net/data_and_products/gridded_bathymetry_data/)
   - [open topography global_1km_relief_and_bathymetry](https://portal.opentopography.org/raster?opentopoID=OTSRTM.042013.4326.1)
-  - [MERIT DEM](https://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) - also on GEE
+  - [MERIT DEM](https://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) - also on GEE, 90m
   - [ArcticDEM](https://www.pgc.umn.edu/data/arcticdem/)
   - [REMA Antarctic DEM](https://www.pgc.umn.edu/data/rema/) - 2 meters
   - [EarthDEM](https://www.pgc.umn.edu/data/earthdem/) - 2 meters
+  - pDemTools and xDem packages in python
 
 ## Native lands data
   -[Native Land Information System](https://nativeland.info/)
