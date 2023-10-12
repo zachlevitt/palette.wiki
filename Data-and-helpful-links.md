@@ -66,6 +66,7 @@
   - [MERIT DEM](https://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) - also on GEE
   - [ArcticDEM](https://www.pgc.umn.edu/data/arcticdem/)
   - [REMA Antarctic DEM](https://www.pgc.umn.edu/data/rema/) - 2 meters
+  - [EarthDEM](https://www.pgc.umn.edu/data/earthdem/) - 2 meters
 
 ## Native lands data
   -[Native Land Information System](https://nativeland.info/)
