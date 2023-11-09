@@ -80,6 +80,9 @@
 
 ## urbanization
   - https://osf.io/fzv5e/
+  - [Europe buildings](https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DBSM/DBSM_Europe_R2023/)
+    - https://publications.jrc.ec.europa.eu/repository/handle/JRC135616
+    - https://isprs-archives.copernicus.org/articles/XLVIII-4-W7-2023/47/2023/isprs-archives-XLVIII-4-W7-2023-47-2023.pdf
 
 ### Projection tools
   - [ProjectionWizard](https://projectionwizard.org/)
