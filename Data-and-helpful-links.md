@@ -68,6 +68,7 @@
   - [REMA Antarctic DEM](https://www.pgc.umn.edu/data/rema/) - 2 meters
   - [EarthDEM](https://www.pgc.umn.edu/data/earthdem/) - 2 meters
   - pDemTools and xDem packages in python
+  - [NOAA Digital Coast](https://coast.noaa.gov/dataviewer/#/lidar/search/) collection of DEM/Lidar for U.S. mostly on coasts 
 
 ## Native lands data
   -[Native Land Information System](https://nativeland.info/)
