@@ -59,8 +59,8 @@
   - USGS NLCD
 
 ### DEM
-  - [SRTM 30M](http://dwtkns.com/srtm30m/) - also available on GEE
-  - [SRTM 90M](http://dwtkns.com/srtm/) - also available on GEE
+  - [SRTM 30M](http://dwtkns.com/srtm30m/) - also available on GEE (broken)
+  - [SRTM 90M](http://dwtkns.com/srtm/) - also available on GEE (broken)
   - [GEBCO worldwide bathymetry data](https://www.gebco.net/data_and_products/gridded_bathymetry_data/)
   - [open topography global_1km_relief_and_bathymetry](https://portal.opentopography.org/raster?opentopoID=OTSRTM.042013.4326.1)
   - [MERIT DEM](https://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) - also on GEE, 90m
@@ -68,7 +68,8 @@
   - [REMA Antarctic DEM](https://www.pgc.umn.edu/data/rema/) - 2 meters
   - [EarthDEM](https://www.pgc.umn.edu/data/earthdem/) - 2 meters
   - pDemTools and xDem packages in python
-  - [NOAA Digital Coast](https://coast.noaa.gov/dataviewer/#/lidar/search/) collection of DEM/Lidar for U.S. mostly on coasts 
+  - [NOAA Digital Coast](https://coast.noaa.gov/dataviewer/#/lidar/search/) collection of DEM/Lidar for U.S. mostly on coasts
+  - [OpenTopography SRTM downloader](https://portal.opentopography.org/raster?opentopoID=OTSRTM.082015.4326.1)
 
 ## Native lands data
   -[Native Land Information System](https://nativeland.info/)
