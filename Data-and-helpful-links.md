@@ -86,6 +86,19 @@
     - https://publications.jrc.ec.europa.eu/repository/handle/JRC135616
     - https://isprs-archives.copernicus.org/articles/XLVIII-4-W7-2023/47/2023/isprs-archives-XLVIII-4-W7-2023-47-2023.pdf
 
+## Population density
+  - Global Human Settlements | https://ghsl.jrc.ec.europa.eu/download.php
+  - Worldpop | https://www.worldpop.org/
+  - Columbia (several) | https://sedac.ciesin.columbia.edu/data/sets/browse?facets=theme:population&facets=data-type:raster
+  - Rasterized Census blocks | https://www.sciencebase.gov/catalog/item/57753ebee4b07dd077c70868
+  - Facebook | https://data.humdata.org/dataset/highresolutionpopulationdensitymaps
+  - Historical population dataset for the conterminous US |  https://figshare.com/articles/dataset/Historical_population_dataset_for_the_conterminous_US/5803110
+  - Landscan | https://landscan.ornl.gov/ | good for U.S. 
+  - Wildfire Risk to Communities | https://www.fs.usda.gov/rds/archive/catalog/RDS-2020-0060
+  - Facebook thing ? | https://engineering.fb.com/2016/11/15/core-data/open-population-datasets-and-open-challenges/
+
+
+
 ### Projection tools
   - [ProjectionWizard](https://projectionwizard.org/)
 
