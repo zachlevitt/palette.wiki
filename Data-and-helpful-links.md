@@ -97,6 +97,8 @@
   - Wildfire Risk to Communities | https://www.fs.usda.gov/rds/archive/catalog/RDS-2020-0060
   - Facebook thing ? | https://engineering.fb.com/2016/11/15/core-data/open-population-datasets-and-open-challenges/
 
+### Buildings
+  - Derived from AI buildings covering globe: https://sat-io.earthengine.app/view/gba | https://mediatum.ub.tum.de/1782307
 
 
 ### Projection tools
